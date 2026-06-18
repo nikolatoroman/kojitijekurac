@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <title>PS Games Store</title>
+
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="header-placeholder"></div>
+
+<section class="hero">
+    <h1>PlayStation Igre na Popustu</h1>
+    <p>Najbolje PS4 i PS5 igre po najnižim cenama.</p>
+</section>
+
+<section class="games-grid">
+
+    <div class="game-card">
+        <span class="discount">-40%</span>
+
+        <img src="images/game1.jpg" alt="">
+
+        <h3>FC 26</h3>
+
+        <div class="price">
+            <span class="new-price">29.99€</span>
+            <span class="old-price">49.99€</span>
+        </div>
+
+        <button>Kupi</button>
+    </div>
+
+    <div class="game-card">
+        <span class="discount">-35%</span>
+
+        <img src="images/game2.jpg" alt="">
+
+        <h3>GTA V</h3>
+
+        <div class="price">
+            <span class="new-price">12.99€</span>
+            <span class="old-price">19.99€</span>
+        </div>
+
+        <button>Kupi</button>
+    </div>
+
+</section>
+
+
+<section class="features">
+
+    <div class="feature-box">
+        <h3>🎮 Originalne igre</h3>
+        <p>Sve PlayStation igre su originalne i licencirane.</p>
+    </div>
+
+    <div class="feature-box">
+        <h3>🚚 Brza dostava</h3>
+        <p>Dostava na teritoriji cele Srbije u roku od 24-48h.</p>
+    </div>
+
+    <div class="feature-box">
+        <h3>💳 Sigurno plaćanje</h3>
+        <p>Platite karticom ili pouzećem bez dodatnih troškova.</p>
+    </div>
+
+</section>
+</main>
+  
+  
+<div id="footer-placeholder"></div>
+
+  <script>
+  fetch('components/header.html')
+  .then(response => response.text())
+  .then(data => {
+      document.getElementById('header-placeholder').innerHTML = data;
+  });
+
+  fetch('components/footer.html')
+  .then(response => response.text())
+  .then(data => {
+      document.getElementById('footer-placeholder').innerHTML = data;
+  });
+  </script>
+
+</body>
+</html>

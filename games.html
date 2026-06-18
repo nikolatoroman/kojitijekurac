@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="sr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PS Igre</title>
+
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/games.css">
+</head>
+
+<body>
+
+    <div id="header-placeholder"></div>
+
+    <main class="games-page">
+
+        <h1>PlayStation Igre</h1>
+
+        <div class="filters">
+
+            <input type="text" placeholder="Pretraži igru...">
+
+            <select>
+                <option>Sve platforme</option>
+                <option>PS4</option>
+                <option>PS5</option>
+            </select>
+
+            <select>
+                <option>Sortiraj</option>
+                <option>Najprodavanije</option>
+                <option>Cena rastuće</option>
+                <option>Cena opadajuće</option>
+                <option>A-Z</option>
+            </select>
+
+        </div>
+
+        <div class="games-container">
+
+        </div>
+
+        <section class="more-games">
+
+    <div class="game-card">
+        <img src="/IgricePS/images/spiderman2.jpg" alt="Spider-Man 2">
+        <h3>Marvel's Spider-Man 2</h3>
+        <p>PS5</p>
+        <span>7.999 RSD</span>
+    </div>
+
+    <div class="game-card">
+        <img src="/IgricePS/images/godofwar.png" alt="God of War">
+        <h3>God of War Ragnarök</h3>
+        <p>PS5</p>
+        <span>6.999 RSD</span>
+    </div>
+
+    <div class="game-card">
+        <img src="/IgricePS/images/UFC6.jpg" alt="UFC6">
+        <h3>UFC6</h3>
+        <p>PS5</p>
+        <span>5.999 RSD</span>
+    </div>
+
+    <div class="game-card">
+        <img src="/IgricePS/images/fc26.jpg" alt="FC 26">
+        <h3>EA Sports FC 26</h3>
+        <p>PS5</p>
+        <span>8.499 RSD</span>
+    </div>
+
+</section>
+
+<section class="features">
+
+    <div class="feature-box">
+        <h3>🎮 Originalne igre</h3>
+        <p>Sve PlayStation igre su originalne i licencirane.</p>
+    </div>
+
+    <div class="feature-box">
+        <h3>🚚 Brza dostava</h3>
+        <p>Dostava na teritoriji cele Srbije u roku od 24-48h.</p>
+    </div>
+
+    <div class="feature-box">
+        <h3>💳 Sigurno plaćanje</h3>
+        <p>Platite karticom ili pouzećem bez dodatnih troškova.</p>
+    </div>
+
+</section>
+</main>
+  
+  
+<div id="footer-placeholder"></div>
+
+  <script>
+  fetch('components/header.html')
+  .then(response => response.text())
+  .then(data => {
+      document.getElementById('header-placeholder').innerHTML = data;
+  });
+
+  fetch('components/footer.html')
+  .then(response => response.text())
+  .then(data => {
+      document.getElementById('footer-placeholder').innerHTML = data;
+  });
+  </script>
+      
+</body>
+</html>
